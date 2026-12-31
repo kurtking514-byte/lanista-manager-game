@@ -4,9 +4,9 @@
 
 A lanista was a man who owned gladiators in ancient Rome. In this game you are the lanista. You buy men, train them and send them to fight. You choose the man, his weapons and his orders. Then you can only watch.
 
-**[Watch the trailer](trailer.mp4)** (51 seconds, with sound)
+**[Watch the trailer](https://kurtking514-byte.github.io/lanista-manager-game/trailer.mp4)** (51 seconds, with sound)
 
-![A few seconds from the trailer](preview.gif)
+[![A few seconds from the trailer](preview.gif)](https://kurtking514-byte.github.io/lanista-manager-game/trailer.mp4)
 
 ## What you do
 
